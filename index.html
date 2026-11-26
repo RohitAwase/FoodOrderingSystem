@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOS | Food Ordering System</title>
+
+    <link rel="shortcut icon" href="Assets/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar" aria-label="Sidebar navigation">
+            <div class="sidebar-header">
+                <img src="Assets/FOSlogo.png" alt="FOS logo" class="brand-logo">
+                <button class="sidebar-close" type="button" aria-label="Close sidebar">&times;</button>
+            </div>
+            <div class="restaurant-info">
+                <h2>Our Restaurant Menu</h2>
+                <p>Fresh food. Happy mood.</p>
+            </div>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+                <div class="nav-group">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home" class="home-link">Home</a></li>
+                        <li><a href="#menu" class="menu-link">Explore Menu</a></li>
+                        <li><a href="#">Your Order</a></li>
+                        <li><a href="#">Wallet</a></li>
+                        <li><a href="#">Profile</a></li>
+                        <li><a href="#">Logout</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav-group">
+                    <h3>More About Us</h3>
+                    <ul>
+                        <li><a href="#">Our Blog</a></li>
+                        <li><a href="#">Upcoming Dishes</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Social Media</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <div class="sidebar-overlay" aria-hidden="true"></div>
+
+        <!-- Main content -->
+        <main class="main-content">
+            <header class="navbar">
+                <button class="sidebar-toggle" type="button" aria-label="Open navigation">&#9776;</button>
+
+                <form class="search-form" id="search-form" role="search">
+                    <span class="search-icon" aria-hidden="true">&#128269;</span>
+                    <input
+                        type="search"
+                        id="search-input"
+                        placeholder="Search food items..."
+                        aria-label="Search food items"
+                    >
+                </form>
+
+                <div class="nav-actions">
+                    <button class="btn btn-primary signup-btn" type="button">Signup</button>
+                    <button class="btn btn-primary" type="button">Login</button>
+                </div>
+
+                <img src="Assets/FOSlogo.png" alt="FOS logo" class="navbar-logo">
+            </header>
+
+            <!-- Screen 1: Home -->
+            <section class="hero-section" id="home">
+                <img
+                    src="Assets/heroimage.png"
+                    alt="Delicious food from our restaurant"
+                    class="hero-image"
+                >
+            </section>
+
+            <!-- Screen 2: Menu-focused view -->
+            <section class="menu-section" id="menu">
+                <div class="section-header">
+                    <div>
+                        <h1>Our Menu</h1>
+                        <p>Discover delicious meals made for you.</p>
+                    </div>
+                    <button class="btn btn-secondary" id="home-button" type="button" hidden>
+                        Back to Home
+                    </button>
+                </div>
+
+                <p class="menu-status" id="menu-status" role="status" aria-live="polite">
+                    Loading menu...
+                </p>
+
+                <div class="food-grid" id="food-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
